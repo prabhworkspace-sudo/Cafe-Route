@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Cafe Route</title>
+<style>
+  .sticky-tag {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 100;
+    background: #F2A33A;
+    color: #1F1B18;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    transition: all 0.3s;
+  }
+
+  .sticky-tag:hover {
+    background: #1F1B18;
+    color: #F2A33A;
+    transform: translateY(-3px);
+  }
+
+  .poster-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.85);
+    text-align: center;
+  }
+
+  .poster-popup:target {
+    display: block;
+  }
+
+  .poster-popup img {
+    width: auto !important;
+    height: auto !important;
+    max-width: 90% !important;
+    max-height: 80vh !important;
+    object-fit: contain !important;
+    margin-top: 70px !important;
+  }
+
+  .poster-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #F5EFE6;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+  }
+
+  .poster-close:hover {
+    color: #F2A33A;
+  }
+</style>
+
+</head>
+<body>
+<a href="#zomato-poster" class="sticky-tag">Now on Zomato</a>
+
+<div id="zomato-poster" class="poster-popup">
+  <a href="#" class="poster-close">Close ✕</a>
+  <img src="zomato poster.PNG" alt="Cafe Route is available on Zomato">
+</div>
+  <header>
+<h1>Cafe Route</h1>
+<p>Your route to Good Coffee, Good Food, and Good Conversations.</p>
+</header><hr>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="visit.html">Visit Us</a>
+</nav>
+<hr>
+<main>
+<h2>Our Menu</h2>
+
+<h3>Sandwiches</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="34%">
+      <ul>
+        <li>All Veggies</li>
+        <li>Cheese Corn</li>
+        <li>Paneer Tikka</li>
+        <li>Veg Supreme</li>
+        <li>Chicken Tikka</li>
+        <li>Route Special</li>
+      </ul>
+    </td>
+    <td width="33%" align="center"><img src="IMG_3481.PNG" alt="Sandwich" width="100%" height="180"></td>
+    <td width="33%" align="center"><img src="IMG_3482.PNG" alt="Sandwich" width="100%" height="180"></td>
+  </tr>
+</table>
+
+<h3>Burgers</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3489.PNG" alt="Veg Tikki" width="100%" height="180"><br><b>Veg Tikki</b></td>
+    <td width="33%" align="center"><img src="IMG_3488.PNG" alt="Corn Blast" width="100%" height="180"><br><b>Corn Blast</b></td>
+    <td width="33%" align="center"><img src="IMG_3485.PNG" alt="Paneer Tikka" width="100%" height="180"><br><b>Paneer Tikka</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3487.PNG" alt="Chicken Tandoori" width="100%" height="180"><br><b>Chicken Tandoori</b></td>
+    <td width="33%" align="center"><img src="IMG_3486.PNG" alt="Flare Chicken" width="100%" height="180"><br><b>Flare Chicken</b></td>
+    <td width="33%" align="center"><img src="IMG_3487.PNG" alt="Chicken Loaded" width="100%" height="180"><br><b>Chicken Loaded</b></td>
+  </tr>
+</table>
+
+<h3>Wraps</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3490.PNG" alt="Plain Veggies" width="100%" height="180"><br><b>Plain Veggies</b></td>
+    <td width="33%" align="center"><img src="IMG_3492.PNG" alt="Spicy Corn" width="100%" height="180"><br><b>Spicy Corn</b></td>
+    <td width="33%" align="center"><img src="IMG_3493.PNG" alt="Paneer Tandoori" width="100%" height="180"><br><b>Paneer Tandoori</b></td>
+  </tr>
+  <tr>
+    <td colspan="2" width="67%" align="left">
+      <b>Fiery Chicken</b><br>
+      <b>Smoked Chicken</b>
+    </td>
+    <td width="33%" align="center"><img src="IMG_3491.PNG" alt="Chicken wrap" width="100%" height="180"></td>
+  </tr>
+</table>
+
+<h3>Pasta</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3557.PNG" alt="Penne Arrabiata" width="100%" height="180"><br><b>Penne Arrabiata</b></td>
+    <td width="33%" align="center"><img src="IMG_3554.PNG" alt="Penne Alfredo" width="100%" height="180"><br><b>Penne Alfredo</b></td>
+    <td width="33%" align="center"><img src="IMG_3556.PNG" alt="Ultimate Twist" width="100%" height="180"><br><b>Ultimate Twist</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3555.PNG" alt="Creamy Garlic" width="100%" height="180"><br><b>Creamy Garlic</b></td>
+    <td width="33%" align="center"><img src="IMG_3558.PNG" alt="Grilled Chicken" width="100%" height="180"><br><b>Grilled Chicken</b></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+<h3>Chinese</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3510.PNG" alt="Veg Noodles" width="100%" height="180"><br><b>Veg Noodles</b></td>
+    <td width="33%" align="center"><img src="IMG_3513.JPG" alt="Chicken Noodles" width="100%" height="180"><br><b>Chicken Noodles</b></td>
+    <td width="33%" align="center"><img src="IMG_3511.JPG" alt="Paneer Chilli" width="100%" height="180"><br><b>Paneer Chilli</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3512.PNG" alt="Chicken Chilli" width="100%" height="180"><br><b>Chicken Chilli</b></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+<h3>Bruschetta</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3474.PNG" alt="Veg Noodles" width="100%" height="180"><br><b>Fresh Veggies</b></td>
+    <td width="33%" align="center"><img src="IMG_3472.PNG" alt="Chicken Noodles" width="100%" height="180"><br><b>Jalapeño Corn</b></td>
+    <td width="33%" align="center"><img src="IMG_3475.PNG" alt="Paneer Chilli" width="100%" height="180"><br><b>Spicy Paneer</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3473.PNG" alt="Chicken Chilli" width="100%" height="180"><br><b>Grilled Chicken</b></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+<h3>Coffee</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3526.PNG" alt="Americano" width="100%" height="180"><br><b>Americano</b></td>
+    <td width="33%" align="center"><img src="IMG_3527.PNG" alt="Cappuccino" width="100%" height="180"><br><b>Cappuccino</b></td>
+    <td width="33%" align="center"><img src="IMG_3523.PNG" alt="Flat White" width="100%" height="180"><br><b>Flat White</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3529.PNG" alt="Latte" width="100%" height="180"><br><b>Latte</b></td>
+    <td width="33%" align="center"><img src="IMG_3528.PNG" alt="Mocaccino" width="100%" height="180"><br><b>Mocaccino</b></td>
+    <td width="33%" align="center"><img src="IMG_3519.PNG" alt="Honey Cinnamon" width="100%" height="180"><br><b>Honey Cinnamon</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3520.PNG" alt="Hot Chocolate" width="100%" height="180"><br><b>Hot Chocolate</b></td>
+    <td width="33%" align="center"><img src="IMG_3517.PNG" alt="Frappe" width="100%" height="180"><br><b>Frappe</b></td>
+    <td width="33%" align="center"><img src="IMG_3524.PNG" alt="Iced Coffee" width="100%" height="180"><br><b>Iced Coffee</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3518.PNG" alt="Iced Latte" width="100%" height="180"><br><b>Iced Latte</b></td>
+    <td width="33%" align="center"><img src="IMG_3517.PNG" alt="Iced Mocha" width="100%" height="180"><br><b>Iced Mocha</b></td>
+    <td width="33%" align="center"><img src="IMG_3521.PNG" alt="French Vanilla" width="100%" height="180"><br><b>French Vanilla</b></td>
+  </tr>
+</table>
+
+<h3>Subs</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="IMG_3478.PNG" alt="Super Veggies" width="100%" height="180"><br><b>Super Veggies</b></td>
+    <td width="33%" align="center" valign="top"><img src="IMG_3478.PNG" alt="Cheesy Corn" width="100%" height="180"><br><b>Cheesy Corn</b></td>
+    <td width="33%" align="center" valign="top"><img src="IMG_3477.PNG" alt="Paneer Tikka" width="100%" height="180"><br><b>Paneer Tikka</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="IMG_3476.PNG" alt="Tandoori Chicken" width="100%" height="180"><br><b>Tandoori Chicken</b></td>
+    <td width="33%" align="center" valign="top"><img src="IMG_3476.PNG" alt="Zingy chicken" width="100%" height="180"><br><b>Zingy chicken</b></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+<h3>Pizza</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3495.PNG" alt="Margherita" width="100%" height="180"><br><b>Margherita</b></td>
+    <td width="33%" align="center"><img src="IMG_3494.JPG" alt="Farm Fresh" width="100%" height="180"><br><b>Farm Fresh</b></td>
+    <td width="33%" align="center"><img src="IMG_3498.PNG" alt="Cheese Corn" width="100%" height="180"><br><b>Cheese Corn</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3494.JPG" alt="Mexican Heat" width="100%" height="180"><br><b>Mexican Heat</b></td>
+    <td width="33%" align="center"><img src="IMG_3496.PNG" alt="Paneer Tikka" width="100%" height="180"><br><b>Paneer Tikka</b></td>
+    <td width="33%" align="center"><img src="IMG_3497.PNG" alt="Chicken Tikka" width="100%" height="180"><br><b>Chicken Tikka</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3497.PNG" alt="Chicken Peri Peri" width="100%" height="180"><br><b>Chicken Peri Peri</b></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+<h3>Salads</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+      <td width="33%" align="center"><img src="IMG_3536.JPG" alt="Farm Fresh Salad" width="100%" height="180"><br><b>Farm Fresh</b></td>
+      <td width="33%" align="center"><img src="IMG_3535.PNG" alt="Classic Paneer Salad" width="100%" height="180"><br><b>Classic Paneer</b></td>
+      <td width="33%" align="center"><img src="IMG_3537.PNG" alt="Fruit and Nuts Salad" width="100%" height="180"><br><b>Fruits and Nuts</b></td>
+    </tr>
+    <tr>
+      <td width="33%" align="center"><img src="IMG_3538.PNG" alt="Smokey Chicken Salad" width="100%" height="180"><br><b>Smokey Chicken</b></td>
+      <td width="33%"></td>
+      <td width="33%"></td>
+    </tr>
+  </table>
+
+  
+
+<h3>Mocktails</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3565.PNG" alt="Iced Lemon Tea" width="100%" height="180"><br><b>Iced Lemon Tea</b></td>
+    <td width="33%" align="center"><img src="IMG_3563.PNG" alt="Mint Mojito" width="100%" height="180"><br><b>Mint Mojito</b></td>
+    <td width="33%" align="center"><img src="IMG_3567.PNG" alt="Blue Lagoon" width="100%" height="180"><br><b>Blue Lagoon</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3560.PNG" alt="Green Apple" width="100%" height="180"><br><b>Green Apple</b></td>
+    <td width="33%" align="center"><img src="IMG_3564.PNG" alt="Watermelon" width="100%" height="180"><br><b>Watermelon</b></td>
+    <td width="33%" align="center"><img src="IMG_3562.PNG" alt="Ginger Fizz" width="100%" height="180"><br><b>Ginger Fizz</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3559.PNG" alt="Cranberry Spark" width="100%" height="180"><br><b>Cranberry Spark</b></td>
+    <td width="33%" align="center"><img src="IMG_3561.PNG" alt="Spicy Jamun" width="100%" height="180"><br><b>Spicy Jamun</b></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+<h3>Shakes</h3>
+<table width="100%" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><img src="IMG_3551.PNG" alt="Butterscotch" width="100%" height="180"><br><b>Butterscotch</b></td>
+    <td width="33%" align="center" ><img src="IMG_3552.PNG" alt="Strawberry" width="100%" height="180"><br><b>Strawberry</b></td>
+    <td width="33%" align="center"><img src="IMG_3549.PNG" alt="Classic Vanilla" width="100%" height="180"><br><b>Classic Vanilla</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" ><img src="IMG_3544.PNG" alt="Blue Sea" width="100%" height="180"><br><b>Blue Sea</b></td>
+    <td width="33%" align="center" ><img src="IMG_3544.PNG" alt="Black Current" width="100%" height="180"><br><b>Black Current</b></td>
+    <td width="33%" align="center"><img src="IMG_3548.PNG" alt="Alphonso" width="100%" height="180"><br><b>Alphonso</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" ><img src="IMG_3550.PNG" alt="Oreo Fantasy" width="100%" height="180"><br><b>Oreo Fantasy</b></td>
+    <td width="33%" align="center" ><img src="IMG_3546.PNG" alt="Choco Blast" width="100%" height="180"><br><b>Choco Blast</b></td>
+    <td width="33%" align="center"><img src="IMG_3542.PNG" alt="Coffe Caramel" width="100%" height="180"><br><b>Coffe Caramel</b></td>
+  </tr> 
+  <tr>
+    <td width="33%" align="center" ><img src="IMG_3543.PNG" alt="Nutella Brownie" width="100%" height="180"><br><b>Nutella Brownie</b></td>
+    <td width="33%" align="center"><img src="IMG_3545.PNG" alt="Mix Berry" width="100%" height="180"><br><b>Mix Berry</b></td>
+    <td width="33%" align="center" ><img src="IMG_3547.PNG" alt="Fruit Blast" width="100%" height="180"><br><b>Fruit Blast</b></td>
+  </tr>
+</table>
+
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+    <td width="33%" valign="top">
+      <h3>Add-Ons</h3>
+      <ul>
+        <li>Veg Add-Ons</li>
+        <li>Extra Cheese</li>
+        <li>Extra Chicken</li>
+        <li>Any Dip</li>
+      </ul>
+    </td>
+    <td width="33%"></td>
+    <td width="33%" valign="top">
+      <h3>Extra</h3>
+      <ul>
+        <li>Extra Shot</li>
+        <li>Flavour</li>
+      </ul>
+      <h4>Flavours</h4>
+      <ul>
+        <li>Tiramisu</li>
+        <li>Hazelnut</li>
+        <li>Honey</li>
+      </ul>
+    </td>
+    </tr>
+  </table>
+  </main>
+
+<hr>
+<p  id="contact" align="right" > <a href="tel:+918568800030">Contact Cafe Route</a> </p>
+<footer>
+  <p>Cafe Route : SCO 7 , Gurdev Vihar Market, Dr Kehar Singh Marg, Muktsar, Punjab</p>
+</footer>
+</body>
+</html>

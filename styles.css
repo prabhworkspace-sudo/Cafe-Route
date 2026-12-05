@@ -1,0 +1,116 @@
+body {
+  background: #F5EFE6;   /* Cream */
+  color: #2A2522;        /* Dark Espresso */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+header, footer {
+  background: #1F1B18;   /* Charcoal */
+  color: #F5EFE6;        /* Cream */
+  padding: 24px 40px;
+}
+
+header p {
+  color: #F2A33A;        /* Amber */
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+h2 {
+  font-size: 28px;
+  border-bottom: 2px solid #F2A33A;   /* Amber */
+  display: inline-block;
+}
+
+nav {
+  background: #1F1B18;   /* Charcoal */
+  padding: 0 40px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 14px 18px;
+  color: #F5EFE6;        /* Cream */
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #F2A33A;        /* Amber */
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+img {
+  width: 100%;
+}
+
+.btn {display: inline-block;      /* lets padding and margin work fully */
+  background: #F2A33A;        /* Amber */
+  color: #1F1B18;             /* Charcoal */
+  padding: 12px 28px;
+  margin-right: 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase
+
+}
+
+.btn:hover {
+  background: #D98E1F;        /* Deep Amber */
+}
+
+.btn:active {
+  background: #1F1B18;        /* Charcoal */
+  color: #F2A33A;             /* Amber */
+}
+
+.btn:focus {
+  outline: 3px solid #8B3A2B; /* Brick */
+}
+
+.info-box {
+  background: #FFFFFF;
+  border-left: 6px solid #F2A33A;   /* Amber */
+  padding: 10px 24px;
+  margin-bottom: 24px;
+}
+
+.info-box:hover {
+  border-left-color: #8B3A2B;       /* Brick */
+}
+
+.info-box p:first-of-type {
+  font-size: 18px;
+}
+
+iframe {
+  display: block;
+  border: 4px solid #1F1B18;        /* Charcoal */
+}
+
+img {
+    box-sizing: border-box;
+    border: 8px solid #1F1B18;        /* Charcoal */
+    border-radius: 20px;
+    vertical-align: top
+    margin: 6px 0;      /* Charcoal */
+}
